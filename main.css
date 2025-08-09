@@ -1,0 +1,55 @@
+body{
+    background-color: rgb(231, 214, 233);
+}
+
+h1{
+    color: #030405cb;
+    background-color: hsla(27, 95%, 63%, 0.788);
+    text-align: center;
+    margin: 0;
+}
+p{
+    text-align:justify
+    
+}
+ul{
+    text-align: center;
+    
+}
+footer{
+    text-align: center;
+    bottom: 0%; 
+    width: 100%;
+    height: auto;
+    background-color: hsla(27, 95%, 63%, 0.788);
+    padding: 10px;
+    position: fixed;
+    margin: 0 auto;
+    display: block;
+}
+
+.texto{
+    text-align: justify;
+    color: rgb(0, 0, 0);
+}
+
+h2{
+    text-align: center;
+    margin: 20px;
+}
+
+.sobre{
+    text-align: justify;
+    color: rgb(0, 0, 0);
+}
+
+.proj{
+    text-align: center;
+}
+
+.img{
+    width: 1000px;
+    height: 500px;
+    margin: 0 auto;
+    display: block;
+}
